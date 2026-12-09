@@ -1,15 +1,15 @@
 {
   "site": "https://xn--80aegea9arpq.xn--p1ai",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "godovoy-rasklad-taro-12-mesyacev",
       "title": "Годовой расклад Таро на 12 месяцев: на Новый год и день рождения",
+      "url": "https://xn--80aegea9arpq.xn--p1ai/blog/godovoy-rasklad-taro-12-mesyacev/",
       "date": "2026-12-09"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "skolko-stoit-rasklad-taro-onlayn",
       "title": "Сколько стоит расклад Таро онлайн: цены и порядок работы",
