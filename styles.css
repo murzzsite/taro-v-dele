@@ -243,3 +243,5 @@ section { padding: 96px 0; }
 .agree input { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; padding: 0; accent-color: var(--accent-dark); }
 .agree a { color: var(--accent-dark); }
 .footer__inner a { color: var(--accent-dark); }
+
+@media (max-width: 560px) { .contacts__inner { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
