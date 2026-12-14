@@ -1,7 +1,16 @@
 {
   "site": "https://xn--80aegea9arpq.xn--p1ai",
   "updated": "2026-12-14",
-  "awaiting": [],
+  "awaiting": [
+    {
+      "slug": "kak-zadat-vopros-taro",
+      "path": "articles/kak-zadat-vopros-taro.md",
+      "title": "Как задать вопрос Таро: формулировки, примеры и подготовка к раскладу",
+      "description": "Как сформулировать вопрос для расклада Таро: удачные и неудачные примеры, что написать о ситуации и какой расклад подойдёт под ваш запрос.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://xn--80aegea9arpq.xn--p1ai/blog/preview/87c04c184721/kak-zadat-vopros-taro/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
