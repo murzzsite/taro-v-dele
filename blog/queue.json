@@ -1,15 +1,15 @@
 {
   "site": "https://xn--80aegea9arpq.xn--p1ai",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "kak-zadat-vopros-taro",
       "title": "Как задать вопрос Таро: формулировки, примеры и подготовка к раскладу",
+      "url": "https://xn--80aegea9arpq.xn--p1ai/blog/kak-zadat-vopros-taro/",
       "date": "2026-12-16"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "godovoy-rasklad-taro-12-mesyacev",
       "title": "Годовой расклад Таро на 12 месяцев: на Новый год и день рождения",
